@@ -18,8 +18,8 @@ It's the solution code of recipe page main challenge.I built this solution with 
 
 ### Links
 
-- Solution URL: https://github.com/Mahak-Panwar/social-links-profile-main.git
-- Live Site URL: https://mahak-panwar.github.io/social-links-profile-main/
+- Solution URL: https://github.com/Mahak-Panwar/recipe-page-main.git
+- Live Site URL: https://mahak-panwar.github.io/recipe-page-main/
 
 
 ## My Process
